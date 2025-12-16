@@ -1,0 +1,133 @@
+/* Universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+/* ---------------- Left Menu ---------------- */
+.left {
+    background-color: #f2f6fa;
+    padding: 15px;
+    color: #0b3d91;
+}
+
+/* Logo */
+.left img {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+/* Menu Links */
+.left a {
+    display: block;
+    padding: 8px;
+    margin: 6px 0;
+    text-decoration: none;
+    color: #0b3d91;
+    font-weight: bold;
+}
+.left a:hover {
+    background-color: #0b3d91;
+    color: white;
+    text-transform: uppercase;
+}
+
+/* Menu Header */
+#header {
+    background-color: #0b3d91;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* ---------------- Center Content ---------------- */
+.center {
+    padding: 20px;
+    color: #333333;
+    background-color: #ffffff;
+    position: relative;
+}
+
+/* Hero Image */
+.center img {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+/* Marquee */
+marquee {
+    color: white;
+    background-color: #0b3d91;
+    padding: 8px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Headings */
+h2 {
+    color: #0b3d91;
+    text-align: center;
+    font-size: 24px;
+    text-transform: capitalize;
+    margin-bottom: 15px;
+}
+
+/* Paragraph */
+p {
+    font-size: 16px;
+    color: #555555;
+    letter-spacing: 0.5px;
+}
+
+/* Service Boxes */
+.service-box {
+    display: inline-block;
+    width: 45%;
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    background-color: #e6f0ff;
+    text-align: center;
+    font-weight: bold;
+    color: #0b3d91;
+}
+
+.service-box img {
+    width: 50px;
+    height: 50px;
+    display: block;
+    margin: 0 auto 5px;
+}
+
+/* ---------------- Right Info ---------------- */
+.right {
+    background-color: #e9eef3;
+    padding: 15px;
+    color: #0b3d91;
+}
+
+/* Right Frame Headings */
+.right h3 {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* List Styling */
+ul, ol {
+    margin-left: 20px;
+    color: #333;
+    font-size: 16px;
+}
+
+/* Team Image */
+.right img {
+    width: 100%;
+    margin-bottom: 10px;
+}

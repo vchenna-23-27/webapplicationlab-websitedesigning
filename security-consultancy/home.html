@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css"> <!-- External CSS -->
+    <style>
+        /* Internal CSS for form styling */
+        .form-container {
+            background-color: #f2f6fa;
+            padding: 20px;
+            margin: 20px auto;
+            width: 90%;
+            max-width: 400px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .form-container h3 {
+            text-align: center;
+            color: #0b3d91;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .form-container label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #0b3d91;
+        }
+
+        .form-container input[type="text"],
+        .form-container input[type="email"],
+        .form-container input[type="password"] {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .form-container input[type="submit"] {
+            background-color: #0b3d91;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .form-container input[type="submit"]:hover {
+            background-color: #07407c;
+        }
+    </style>
+</head>
+
+<body class="center">
+
+    <marquee>🔐 SecureTech – Professional Security Consultancy</marquee>
+
+    <!-- Hero Banner -->
+    <img src="images/home-banner.jpg" alt="Security Banner">
+
+    <h2>Welcome to SecureTech</h2>
+
+    <p>
+        We provide expert security system consultancy for homes, offices, and industries.
+    </p>
+
+    <!-- Service Boxes -->
+    <div class="service-box">
+        <img src="images/cctv.png" alt="CCTV">
+        CCTV Surveillance
+    </div>
+
+    <div class="service-box">
+        <img src="images/access-control.png" alt="Access Control">
+        Access Control
+    </div>
+
+    <!-- Login / Signup Form -->
+    <div class="form-container">
+        <h3>Login / Signup</h3>
+
+        <form action="submit_form.php" method="post"> <!-- form attributes -->
+            
+            <!-- Name -->
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="fullname" placeholder="Enter your full name" required maxlength="50" 
+            style="border-color:#0b3d91;"> <!-- Inline CSS for border color -->
+
+            <!-- Email -->
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <!-- Password -->
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required minlength="6">
+
+            <!-- Submit Button -->
+            <input type="submit" value="Login">
+        </form>
+    </div>
+
+</body>
+</html>

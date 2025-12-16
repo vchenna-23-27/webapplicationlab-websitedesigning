@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Services</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Internal CSS for service cards */
+        .service-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+
+        .service-card {
+            background-color: #f2f6fa;
+            border: 1px solid #0b3d91;
+            border-radius: 10px;
+            width: 250px;
+            margin: 15px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .service-card img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            color: #0b3d91;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .service-card p {
+            color: #333;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .service-card ul {
+            text-align: left;
+            padding-left: 20px;
+        }
+
+        .service-card ul li {
+            margin-bottom: 5px;
+        }
+
+        .service-card a {
+            display: inline-block;
+            margin-top: 10px;
+            text-decoration: none;
+            color: white;
+            background-color: #0b3d91;
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .service-card a:hover {
+            background-color: #07407c;
+        }
+
+        @media (max-width: 800px) {
+            .service-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body class="center">
+
+    <marquee>🔐 SecureTech – Professional Security Consultancy – 24/7 Protection</marquee>
+
+    <h2>Our Services</h2>
+
+    <div class="service-grid">
+
+        <!-- CCTV Systems -->
+        <div class="service-card">
+            <img src="images/cctv.png" alt="CCTV Systems">
+            <h3>CCTV Systems</h3>
+            <p>High-definition CCTV systems for homes, offices, and industries. Monitor your property remotely and ensure safety 24/7.</p>
+            <ul>
+                <li>Real-time monitoring</li>
+                <li>Night vision & HD recording</li>
+                <li>Remote mobile access</li>
+                <li>Cloud storage options</li>
+            </ul>
+            <a href="cctv.html" target="centerFrame">Learn More</a>
+        </div>
+
+        <!-- Fire Alarm Systems -->
+        <div class="service-card">
+            <img src="images/fire-alarm.png" alt="Fire Alarm Systems">
+            <h3>Fire Alarm Systems</h3>
+            <p>Early fire detection and automated alerts to protect life and property. Integrated with sprinklers and emergency notifications.</p>
+            <ul>
+                <li>Smoke & heat detection</li>
+                <li>Automatic notifications to authorities</li>
+                <li>Visual & sound alarms</li>
+                <li>Regular maintenance monitoring</li>
+            </ul>
+            <a href="fire-alarm.html" target="centerFrame">Learn More</a>
+        </div>
+
+        <!-- Access Control Systems -->
+        <div class="service-card">
+            <img src="images/access-control.png" alt="Access Control Systems">
+            <h3>Access Control</h3>
+            <p>Manage building entry efficiently. Use keycards, biometrics, or PINs to secure restricted areas.</p>
+            <ul>
+                <li>Track employee and visitor entry</li>
+                <li>Multi-zone access management</li>
+                <li>Integration with CCTV</li>
+                <li>Flexible permissions</li>
+            </ul>
+            <a href="access-control.html" target="centerFrame">Learn More</a>
+        </div>
+
+        <!-- Cybersecurity -->
+        <div class="service-card">
+            <img src="images/cyber-security.png" alt="Cybersecurity">
+            <h3>Cybersecurity</h3>
+            <p>Protect your digital assets from hackers and malware. Comprehensive risk assessment, monitoring, and data protection.</p>
+            <ul>
+                <li>Network security & firewall setup</li>
+                <li>Risk assessment & vulnerability analysis</li>
+                <li>Employee cyber safety training</li>
+                <li>Data protection compliance</li>
+            </ul>
+            <a href="cybersecurity.html" target="centerFrame">Learn More</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
